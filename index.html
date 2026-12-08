@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Album - Yansy Mulyanti Prihartini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{ box-sizing:border-box; }
+body{ font-family:'Poppins',Arial; background:#1a1a1a; margin:0; color:white; }
+.header{ background:#2d2d2d; color:white; text-align:center; padding:22px 10px; border-bottom:3px solid #E76F51; }
+.header h1{ margin:0; font-size:24px; }
+.menu{ background:#E76F51; display:flex; }
+.menu a{ flex:1; color:white; text-decoration:none; text-align:center; padding:12px 2px; font-weight:bold; font-size:13px; border-right:1px solid white; }
+.menu a:last-child{ border-right:none; }
+.judul{ text-align:center; margin:20px 10px; }
+.wrap{ display:flex; flex-wrap:wrap; justify-content:center; padding:5px; }
+.kotak{ background:white; color:#222; width:46%; margin:6px; padding:12px; border-radius:12px; text-align:center; }
+.kotak img{ width:100%; height:180px; object-fit:cover; border-radius:10px; display:block; }
+.kotak h3{ margin:10px 0 2px; font-size:14px; line-height:1.3; }
+.kotak p{ font-size:12px; color:#555; margin:2px 0; }
+.harga{ color:#E76F51 !important; font-weight:bold !important; font-size:15px !important; margin:6px 0 !important; }
+button{ background:#E76F51; color:white; border:none; padding:11px; width:100%; border-radius:8px; font-weight:bold; cursor:pointer; }
+button:hover{ background:#FF9A76; }
+.keranjang{ background:white; color:#222; width:92%; margin:15px auto; padding:15px; border-radius:10px; text-align:center; }
+.btn-wa{ background:#25D366 !important; }
+.footer{ background:#2d2d2d; color:white; text-align:center; padding:15px; margin-top:20px; border-top:3px solid #E76F51; }
+.badge{ background:#E76F51; color:white; font-size:10px; padding:3px 8px; border-radius:20px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>YANSY ALBUM STORE 💿</h1>
+  <p>Lana Del Rey • Stray Kids • The Weeknd</p>
+  <p style="font-size:12px;">Original • Sealed • Ready Stock</p>
+</div>
+
+<div class="menu">
+  <a href="#Semua">Semua</a>
+  <a href="#Lana">Lana</a>
+  <a href="#SKZ">SKZ</a>
+  <a href="#The Weeknd">The Weeknd</a>
+</div>
+
+<div class="judul">
+  <h2>Album Paling Dicari Minggu Ini 🔥</h2>
+  <p>CD + Photobook + Photocard. Klik + Keranjang buat pesen.</p>
+</div>
+
+<div class="wrap">
+
+  <div class="kotak">
+    <img src="borntodie.jpg">
+    <span class="badge">LANA DEL REY</span>
+    <h3>Born To Die - Album CD</h3>
+    <p>Sealed, include photobook</p>
+    <p class="harga">Rp 285.000</p>
+    <button onclick="beli('Lana - Born To Die - Rp 285.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="nfr.jpg">
+    <span class="badge">LANA DEL REY</span>
+    <h3>Norman Fucking Rockwell! - CD</h3>
+    <p>Best album Lana, wajib punya</p>
+    <p class="harga">Rp 310.000</p>
+    <button onclick="beli('Lana - NFR - Rp 310.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="ultraviolence.jpg">
+    <span class="badge">LANA DEL REY</span>
+    <h3>Ultraviolence - CD</h3>
+    <p>Edisi deluxe, lagu-lagu galau</p>
+    <p class="harga">Rp 295.000</p>
+    <button onclick="beli('Lana - Ultraviolence - Rp 295.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="5star.jpg">
+    <span class="badge">STRAY KIDS</span>
+    <h3>SKZ - 5-STAR Album</h3>
+    <p>Ver. A / B / C, free poster</p>
+    <p class="harga">Rp 350.000</p>
+    <button onclick="beli('SKZ - 5-STAR - Rp 350.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="rockstar.jpg">
+    <span class="badge">STRAY KIDS</span>
+    <h3>SKZ - ROCK-STAR Album</h3>
+    <p>Include photocard random</p>
+    <p class="harga">Rp 340.000</p>
+    <button onclick="beli('SKZ - ROCK-STAR - Rp 340.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="ate.jpg">
+    <span class="badge">STRAY KIDS</span>
+    <h3>SKZ - ATE Album</h3>
+    <p>Newest, sealed 100% ori</p>
+    <p class="harga">Rp 365.000</p>
+    <button onclick="beli('SKZ - ATE - Rp 365.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="afterhour.jpg">
+    <span class="badge">THE WEEKND</span>
+    <h3>After Hours - CD</h3>
+    <p>Blinding Lights, Save Your Tears</p>
+    <p class="harga">Rp 280.000</p>
+    <button onclick="beli('Weeknd - After Hours - Rp 280.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="starboy.jpg">
+    <span class="badge">THE WEEKND</span>
+    <h3>Starboy - CD</h3>
+    <p>Deluxe edition, 18 tracks</p>
+    <p class="harga">Rp 275.000</p>
+    <button onclick="beli('Weeknd - Starboy - Rp 275.000')">+ Keranjang</button>
+  </div>
+
+  <div class="kotak">
+    <img src="dawnfm.jpg">
+    <span class="badge">THE WEEKND</span>
+    <h3>Dawn FM - CD</h3>
+    <p>Take My Breath, Out Of Time</p>
+    <p class="harga">Rp 290.000</p>
+    <button onclick="beli('Weeknd - Dawn FM - Rp 290.000')">+ Keranjang</button>
+  </div>
+
+</div>
+
+<div class="keranjang">
+  <h3>🛒 Keranjang Kamu: <span id="jumlah">0</span> album</h3>
+  <p id="list">Belum ada album nih, pilih dulu yuk!</p>
+  <button class="btn-wa" onclick="checkout()">Checkout ke WA</button>
+</div>
+
+<div class="footer">
+  <p><b>Order? Chat aja :</b></p>
+  <p>IG : @cr_hiroo | WA : 0858-4769-3683</p>
+  <p>Dibuat oleh : Yansy Mulyanti Prihartini - X RPL 2</p>
+  <p>Terima kasih sudah belanja di Yansy Album Store!</p>
+</div>
+
+<script>
+let keranjang = [];
+function beli(nama){
+  keranjang.push(nama);
+  document.getElementById('jumlah').innerText = keranjang.length;
+  document.getElementById('list').innerHTML = keranjang.join('<br>');
+  alert(nama + ' masuk keranjang!');
+}
+function checkout(){
+  if(keranjang.length == 0){ alert('Keranjang masih kosong!'); return; }
+  let pesan = 'Halo kak, saya mau pesan album:\n' + keranjang.join('\n');
+  window.open('https://wa.me/6285847693683?text=' + encodeURIComponent(pesan));
+}
+</script>
+
+</body>
+</html>
